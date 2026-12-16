@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Noa Shoham (Ben-Baruch): Computer Science student and Full Stack developer" width="100%"/>
+<img src="assets/banner-light.svg" alt="Noa Shoham (Ben-Baruch): Computer Science student and Full Stack developer" width="100%"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Noa_Shoham-3B4A66?style=flat-square&labelColor=1F232B&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noa-shoham-ben-baruch-85300a346/)
-[![Email](https://img.shields.io/badge/Email-noashohamw%40gmail.com-34493D?style=flat-square&labelColor=1F232B&logo=gmail&logoColor=white)](mailto:noashohamw@gmail.com)
+<a href="https://www.linkedin.com/in/noa-shoham-ben-baruch-85300a346/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"/></a>
+&nbsp;
+<a href="mailto:noashohamw@gmail.com"><img src="assets/btn-email.svg" alt="Email noashohamw@gmail.com" height="40"/></a>
 
 </div>
 
