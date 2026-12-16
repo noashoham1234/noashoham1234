@@ -1,11 +1,11 @@
 <div align="center">
 
-# Noa Shoham (Ben-Baruch)
+<img src="assets/banner.svg" alt="Noa Shoham (Ben-Baruch): Computer Science student and Full Stack developer" width="100%"/>
 
-**Computer Science student · Full Stack developer**
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Noa_Shoham-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noa-shoham-ben-baruch-85300a346/)
-[![Email](https://img.shields.io/badge/Email-noashohamw%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:noashohamw@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Noa_Shoham-3B4A66?style=flat-square&labelColor=1F232B&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/noa-shoham-ben-baruch-85300a346/)
+[![Email](https://img.shields.io/badge/Email-noashohamw%40gmail.com-34493D?style=flat-square&labelColor=1F232B&logo=gmail&logoColor=white)](mailto:noashohamw@gmail.com)
 
 </div>
 
